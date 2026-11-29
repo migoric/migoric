@@ -14,6 +14,8 @@
 
 I build **agent-native** software — native Apple apps and TypeScript services where the model does only what a model can and the machine does the rest. Bring-your-own-key, tools that run on-device, and a working fallback for when the model isn't there. Every run should be able to explain itself — and if an agent is going to rewrite its own instructions, it should have to prove the rewrite against evidence first.
 
+**agentia** is the through-line: a declarative framework for building agent services, a business host that makes them deployable, an evaluation harness that gates self-improvement with held-out evidence, and a site that documents the whole stack — framework → service → harness → feedback. The same idea shows up on the desktop in Meditor and in the embedded store behind mstore.
+
 ### Projects
 
 - **[Meditor](https://github.com/migoric/Meditor)** — an agent-native document workstation for people who write technical docs on macOS. Point it at a repo and the agent drafts the design doc, the changelog, the weekly report; the preview renders instantly and you iterate together. MCP both ways, BYOK, under 10 MB, no Electron. `Swift` `SwiftUI`
